@@ -7,24 +7,24 @@
 
 ### 方法一：直接下载整合包
 
-内含纯净版Comfyui，下载解压即可直接使用
+内含部署好MiniMax H3模型的纯净版Comfyui，下载解压即可直接使用
 <p>
-  夸：https://pan.quark.cn/s/1d2bd5da10fa
+  夸：https://pan.quark.cn/s/d4ab7191a8e1
 </p>
 <p>
-  度: https://pan.baidu.com/s/1sIqAJT_Y4iaGpCVWGH1yow?pwd=cgmi 提取码: cgmi 
+  度: https://pan.baidu.com/s/1EL0kVEEDJeUU0zzWtiHLrQ?pwd=cgmi
 </p>
 
 <br>
 
-### 方法二：部署在秋叶整合包内
+### 方法二：部署在如秋叶等各种整合包内
 CG迷Comfyui助手是可以直接部署在秋叶整合包里面的
 
 步骤1：
-https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyUI_Helper，把CGMi_ComfyUI_Helper的所有文件（如版本内容文件夹、CGMi_ComfyUI_Helper.exe、translations文件夹），
+https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyUI_Helper
 
 步骤2：
-把上面的文件，直接放置到秋叶整合包的根目录里面，就可以双启动器一起用了。（具体操作，可以看最下方视频教程的10分27秒的讲解）
+把CGMi_ComfyUI_Helper的所有文件，直接放置到秋叶整合包的根目录里面，就可以双启动器一起用了。（具体操作，可以看最下方视频教程的10分27秒的讲解）
 
 <br>
 
@@ -36,7 +36,7 @@ https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyU
 首先下载Comfyui原版官方程序并解压：https://github.com/comfyanonymous/ComfyUI/releases
 
 步骤2：
-https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyUI_Helper，把CGMi_ComfyUI_Helper的所有文件（如版本内容文件夹、CGMi_ComfyUI_Helper.exe、translations文件夹），直接放置到原本Comfyui的根目录里面，放置位置参考下图，
+https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyUI_Helper，把CGMi_ComfyUI_Helper的所有文件直接放置到原本Comfyui的根目录里面，放置位置参考下图，
 <p align="center">
 <img width="199" height="194" alt="iShot_2026-07-27_17 29 07" src="https://github.com/user-attachments/assets/6b01a7d0-39f2-49fe-8416-72c5082426f4" />
 </p>
