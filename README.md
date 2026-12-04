@@ -9,10 +9,10 @@
 
 内含部署好MiniMax H3模型的纯净版Comfyui，下载解压即可直接使用
 <p>
-  夸：https://pan.quark.cn/s/d4ab7191a8e1
+  夸：<a href="https://pan.quark.cn/s/d4ab7191a8e1" target="_blank" rel="noopener">https://pan.quark.cn/s/d4ab7191a8e1</a>
 </p>
 <p>
-  度: https://pan.baidu.com/s/1EL0kVEEDJeUU0zzWtiHLrQ?pwd=cgmi
+  度：<a href="https://pan.baidu.com/s/1EL0kVEEDJeUU0zzWtiHLrQ?pwd=cgmi" target="_blank" rel="noopener">https://pan.baidu.com/s/1EL0kVEEDJeUU0zzWtiHLrQ?pwd=cgmi</a>
 </p>
 
 <br>
@@ -20,8 +20,10 @@
 ### 方法二：部署在如秋叶等各种整合包内
 CG迷Comfyui助手是可以直接部署在秋叶整合包里面的
 
-步骤1：
-https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyUI_Helper
+<p>
+  步骤1：<a href="https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases" target="_blank" rel="noopener">https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases</a>下载解压CGMi_ComfyUI_Helper
+</p>
+
 
 步骤2：
 把CGMi_ComfyUI_Helper的所有文件，直接放置到秋叶整合包的根目录里面，就可以双启动器一起用了。（具体操作，可以看最下方视频教程的10分27秒的讲解）
@@ -32,11 +34,15 @@ https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyU
 
 此方法适用于全新安装Comfyui使用
 
-步骤1：
-首先下载Comfyui原版官方程序并解压：https://github.com/comfyanonymous/ComfyUI/releases
+<p>
+  步骤1：<br>
+  首先下载Comfyui原版官方程序并解压：<a href="https://github.com/comfyanonymous/ComfyUI/releases" target="_blank" rel="noopener">https://github.com/comfyanonymous/ComfyUI/releases</a>
+</p>
+<p>
+  步骤2：<br>
+  <a href="https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases" target="_blank" rel="noopener">https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases</a> 下载解压CGMi_ComfyUI_Helper，把CGMi_ComfyUI_Helper的所有文件直接放置到原本Comfyui的根目录里面，放置位置参考下图：
+</p>
 
-步骤2：
-https://github.com/CGmi-Lab/CGMi_ComfyUI_Helper/releases 下载解压CGMi_ComfyUI_Helper，把CGMi_ComfyUI_Helper的所有文件直接放置到原本Comfyui的根目录里面，放置位置参考下图，
 <p align="center">
 <img width="199" height="194" alt="iShot_2026-07-27_17 29 07" src="https://github.com/user-attachments/assets/6b01a7d0-39f2-49fe-8416-72c5082426f4" />
 </p>
@@ -51,7 +57,7 @@ CG迷Comfyui助手默认需要调用同目录下的python、git文件夹，
 
 
 ### B站视频版使用教程：
-https://www.bilibili.com/video/BV1Mm3Y6zEVc
+https://space.bilibili.com/37181032/lists/9721580?type=season
 
 ### 文字版使用教程：
 [CG迷ComfyUI助手软件说明 2.0.pptx](https://github.com/user-attachments/files/35816718/CG.ComfyUI.2.0.pptx)
