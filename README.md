@@ -56,8 +56,10 @@ CG迷Comfyui助手默认需要调用同目录下的python、git文件夹，
 </p>
 
 
-### B站视频版使用教程：
-https://space.bilibili.com/37181032/lists/9721580?type=season
+<h3>B站视频版使用教程：</h3>
+<p>
+  <a href="https://space.bilibili.com/37181032/lists/9721580?type=season" target="_blank" rel="noopener">https://space.bilibili.com/37181032/lists/9721580?type=season</a>
+</p>
 
 ### 文字版使用教程：
 [CG迷ComfyUI助手软件说明 2.0.pptx](https://github.com/user-attachments/files/35816718/CG.ComfyUI.2.0.pptx)
