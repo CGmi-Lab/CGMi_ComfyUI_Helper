@@ -9,8 +9,9 @@
 
 内含部署好MiniMax H3模型的纯净版Comfyui，下载解压即可直接使用
 <p>
-  夸：<a href="https://pan.quark.cn/s/d4ab7191a8e1" target="_blank" rel="noopener">https://pan.quark.cn/s/d4ab7191a8e1</a>
+  夸：<a href="https://pan.quark.cn/s/facf9897458f" target="_blank" rel="noopener">https://pan.quark.cn/s/facf9897458f</a>
 </p>
+
 <p>
   度：<a href="https://pan.baidu.com/s/1EL0kVEEDJeUU0zzWtiHLrQ?pwd=cgmi" target="_blank" rel="noopener">https://pan.baidu.com/s/1EL0kVEEDJeUU0zzWtiHLrQ?pwd=cgmi</a>
 </p>
